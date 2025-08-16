@@ -1,0 +1,13 @@
+[project]
+name = "22-may"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chainlit>=2.5.5",
+    "openai-agents>=0.0.16",
+    "pymongo>=4.14.0",
+    "python-dotenv>=1.1.0",
+    "rich>=14.0.0",
+]
